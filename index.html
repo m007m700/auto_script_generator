@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScriptLogic AI - 革命性的自动化脚本生成工具</title>
+    <meta name="description" content="依托AI研发的自动化脚本生成工具，解决开发者编码效率瓶颈，实现效率翻倍。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <nav>
+        <div class="logo">ScriptLogic<span>AI</span></div>
+        <div class="nav-links">
+            <a href="#features">特性</a>
+            <a href="#demo">立即演示</a>
+            <button class="btn-primary-sm">开始使用</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="reveal-text">代码效率，从此<span>翻倍</span></h1>
+            <p class="subtitle">告别手动拆解、冗长调试。ScriptLogic AI 深度理解您的需求，自动化完成从逻辑梳理到漏洞排查的全流程。</p>
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="scrollToDemo()">快速生成脚本</button>
+                <button class="btn-secondary">了解核心技术</button>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">2X+</div>
+                    <div class="stat-label">编码效率提升</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">逻辑自动拆解</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">Zero</div>
+                    <div class="stat-label">低级漏洞隐患</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="features" class="features">
+            <h2 class="section-title">解决传统开发的四大痛点</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🧩</div>
+                    <h3>需求拆解难</h3>
+                    <p>不再需要手动分析复杂逻辑，AI 自动将宏观需求拆解为可执行的原子任务。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">✍️</div>
+                    <h3>编码成本高</h3>
+                    <p>自动生成高质量代码，支持多种编程语言，减少重复劳动。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔍</div>
+                    <h3>调试周期长</h3>
+                    <p>内置逻辑校验系统，在代码生成阶段即排除潜在漏洞。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🚀</div>
+                    <h3>响应速度慢</h3>
+                    <p>适配快速迭代需求，让从创意到落地的过程缩短至分钟级。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Demo Section -->
+        <section id="demo" class="demo-section">
+            <div class="demo-container">
+                <div class="demo-header">
+                    <h2>智能生成工作台</h2>
+                    <p>输入您的脚本需求，见证 AI 的魔力</p>
+                </div>
+                
+                <div class="demo-workspace">
+                    <div class="input-panel">
+                        <label for="user-prompt">需求描述</label>
+                        <textarea id="user-prompt" placeholder="例如：编写一个 Python 脚本，自动监控指定文件夹的新增 PDF 文件，并将其内容提取后发送到我的邮箱..."></textarea>
+                        <button id="generate-btn" class="btn-generate">
+                            <span>开始生成</span>
+                            <div class="shimmer"></div>
+                        </button>
+                    </div>
+                    
+                    <div class="output-panel">
+                        <div class="panel-tabs">
+                            <div class="tab active" data-tab="logic">逻辑拆解</div>
+                            <div class="tab" data-tab="code">源代码</div>
+                        </div>
+                        <div class="panel-content">
+                            <div id="logic-output" class="content-view active">
+                                <div class="empty-state">等待需求输入...</div>
+                            </div>
+                            <div id="code-output" class="content-view">
+                                <pre><code id="code-display"></code></pre>
+                            </div>
+                        </div>
+                        <div class="status-bar">
+                            <span id="status-text">系统就绪</span>
+                            <div class="progress-bar-container">
+                                <div id="progress-fill" class="progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ScriptLogic AI. 为高效开发者而生。</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
